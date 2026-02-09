@@ -1,0 +1,55 @@
+[
+  {
+    "repository": "vendor_xiaomi_alioth",
+    "target_path": "vendor/xiaomi/alioth",
+    "branch": "cnb"
+  },
+  {
+    "repository": "Tsaritsa-Prjkt/android_device_xiaomi_sm8250-common",
+    "target_path": "device/xiaomi/sm8250-common",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "Tsaritsa-Prjkt/android_vendor_xiaomi_sm8250-common",
+    "target_path": "vendor/xiaomi/sm8250-common",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "Tsaritsa-Prjkt/android_kernel_xiaomi_sm8250",
+    "target_path": "kernel/xiaomi/sm8250",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "Tsaritsa-Prjkt/android_device_xiaomi_alioth-miuicamera",
+    "target_path": "device/xiaomi/alioth-miuicamera",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "Tsaritsa-Prjkt/android_vendor_xiaomi_alioth-miuicamera",
+    "target_path": "vendor/xiaomi/alioth-miuicamera",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "Tsaritsa-Prjkt/android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "Tsaritsa-Prjkt/android_hardware_dolby",
+    "target_path": "hardware/dolby",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "Tsaritsa-Prjkt/android_packages_apps_GameBar",
+    "target_path": "packages/apps/GameBar",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  }
+]
